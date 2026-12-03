@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 급등 차트 화살표: 검은 배경 위의 빨간 상승 꺾은선 + 화살촉. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:strokeColor="#FF3B30"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20,80 L46,56 L60,66 L84,42" />
+    <path
+        android:fillColor="#FF3B30"
+        android:pathData="M86,24 L100,44 L74,44 Z" />
+</vector>

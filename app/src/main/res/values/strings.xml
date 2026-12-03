@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">급등주 피드</string>
+    <string name="feed_title">급등주 피드</string>
+    <string name="data_basis">데이터 기준: %1$s</string>
+    <string name="data_basis_unknown">데이터 기준: 알 수 없음</string>
+    <string name="item_count">%1$d종목</string>
+    <string name="regime_label">장세: %1$s</string>
+    <string name="source_bundled">출처: 번들 스냅샷</string>
+    <string name="source_remote">출처: 원격 JSON</string>
+    <string name="source_remote_fallback">원격 가져오기 실패 — 번들 데이터 표시 중</string>
+    <string name="refresh">새로고침</string>
+    <string name="settings">설정</string>
+    <string name="back">뒤로</string>
+    <string name="page_of">%1$d / %2$d</string>
+    <string name="tap_for_detail">카드를 눌러 상세 보기</string>
+    <string name="loading">불러오는 중…</string>
+    <string name="empty_title">표시할 종목이 없어요</string>
+    <string name="empty_body">스냅샷에 종목이 없습니다.\n새로고침하거나 설정에서 JSON URL을 확인해 주세요.</string>
+    <string name="load_failed">데이터를 불러오지 못했어요.</string>
+    <string name="retry">다시 시도</string>
+    <string name="score_label">통합점수</string>
+    <string name="grade_label">등급</string>
+    <string name="volume_surge_label">거래량 급증</string>
+    <string name="proj_label">예상량</string>
+    <string name="catalyst_label">촉매</string>
+    <string name="warn_label">경고</string>
+    <string name="why_label">점수 근거</string>
+    <string name="detail_disclaimer">투자 조언이 아닙니다. 스캔 스냅샷 기준 데이터이며 실시간 시세가 아닙니다.</string>
+    <string name="settings_title">설정</string>
+    <string name="settings_url_title">원격 JSON URL</string>
+    <string name="settings_url_body">스캔 JSON을 호스팅하는 URL을 입력하면 앱이 번들 스냅샷 대신 그 URL에서 데이터를 가져옵니다. 비워 두면 번들 스냅샷만 사용합니다.</string>
+    <string name="settings_url_hint">https://example.com/surge_snapshot.json</string>
+    <string name="settings_save">저장하고 새로고침</string>
+    <string name="settings_saved">저장했어요.</string>
+    <string name="settings_url_invalid">URL 형식이 올바르지 않아요. http:// 또는 https:// 로 시작해야 합니다.</string>
+    <string name="settings_reset">번들 데이터로 되돌리기</string>
+    <string name="settings_reset_done">원격 URL을 지웠어요. 번들 스냅샷을 사용합니다.</string>
+    <string name="settings_current_bundled">현재 출처: 번들 스냅샷</string>
+    <string name="settings_current_remote">현재 출처: 원격 JSON (%1$s)</string>
+    <string name="settings_note">원격 가져오기에 실패하면 자동으로 번들 스냅샷으로 전환합니다.</string>
+    <string name="not_found">종목을 찾을 수 없어요.</string>
+</resources>
